@@ -16,7 +16,7 @@
 
     <test name="Checkout Tests">
         <classes>
-            <class name="tests.CheckoutTests"/>
+            <class name="tests. CheckoutTests"/>
         </classes>
     </test>
 
