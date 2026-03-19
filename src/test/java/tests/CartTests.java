@@ -5,7 +5,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.Assert;
 import org.testng.annotations.*;
-        import java.util.List;
+import java.util.List;
 import org.openqa.selenium.WebElement;
 
 public class CartTests {
