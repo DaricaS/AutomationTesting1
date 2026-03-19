@@ -20,3 +20,4 @@ public class LoginTests extends BaseTest {
         String errorMessage = driver.findElement(By.cssSelector("h3[data-test='error']")).getText();
         Assert.assertTrue(errorMessage.contains("Username and password do not match"), "Error message not displayed correctly");
     }
+}
